@@ -1,0 +1,41 @@
+system,sample,annotation_raw,biological_label,p_cauchy,p_median,highlight_in_main_text,rank_within_sample
+mouse_embryo,E16.5_E1S1_MOSTA,Brain,Brain,2.21211959353651e-05,0.0008050811527681,True,1
+mouse_embryo,E16.5_E1S1_MOSTA,Spinal cord,Spinal cord,0.0001288398855079,0.0024587119739549,True,2
+mouse_embryo,E16.5_E1S1_MOSTA,Sympathetic nerve,Sympathetic nerve,0.0007206708419302,0.0066428686035118,True,3
+mouse_embryo,E16.5_E1S1_MOSTA,Dorsal root ganglion,Dorsal root ganglion,0.0023416944405112,0.0123540096146409,True,4
+mouse_embryo,E16.5_E1S1_MOSTA,Meninges,Meninges,0.0057167160372807,0.2644622188301615,True,5
+mouse_embryo,E16.5_E1S1_MOSTA,Jaw and tooth,Jaw and tooth,0.0083358703594655,0.1950817471867392,False,6
+mouse_embryo,E16.5_E1S1_MOSTA,Cartilage primordium,Cartilage primordium,0.011920021353368,0.0665805188274555,False,7
+mouse_embryo,E16.5_E1S1_MOSTA,Submandibular gland,Submandibular gland,0.0237681210882761,0.5433287780858522,False,8
+mouse_embryo,E16.5_E1S1_MOSTA,Cartilage,Cartilage,0.0247784524737715,0.1241402619315488,False,9
+mouse_embryo,E16.5_E1S1_MOSTA,Inner ear,Inner ear,0.0388344891789295,0.1035766110524031,False,10
+mouse_embryo,E16.5_E1S1_MOSTA,Connective tissue,Connective tissue,0.0557852401811572,0.358551434090804,False,11
+mouse_embryo,E16.5_E1S1_MOSTA,Choroid plexus,Choroid plexus,0.0875671209277486,0.1624241208646925,False,12
+mouse_embryo,E16.5_E1S1_MOSTA,Adipose tissue,Adipose tissue,0.0997290994170192,0.429905746894501,False,13
+mouse_embryo,E16.5_E1S1_MOSTA,Muscle,Muscle,0.1059953559287812,0.3624401709003241,False,14
+mouse_embryo,E16.5_E1S1_MOSTA,Mucosal epithelium,Mucosal epithelium,0.1127467098819842,0.2803832743917084,False,15
+mouse_embryo,E16.5_E1S1_MOSTA,Heart,Heart,0.1308149193381418,0.2728999000770452,False,16
+mouse_embryo,E16.5_E1S1_MOSTA,Kidney,Kidney,0.1764462815915928,0.3013027483344803,False,17
+mouse_embryo,E16.5_E1S1_MOSTA,Lung,Lung,0.1825608503480805,0.2880264046109302,False,18
+mouse_embryo,E16.5_E1S1_MOSTA,Adrenal gland,Adrenal gland,0.2673932010436477,0.320216032558113,False,19
+mouse_embryo,E16.5_E1S1_MOSTA,Cavity,Cavity,0.3085751769187972,0.465822070803068,False,20
+mouse_embryo,E16.5_E1S1_MOSTA,Smooth muscle,Smooth muscle,0.7508102299804968,0.6125625813633274,False,21
+mouse_embryo,E16.5_E1S1_MOSTA,GI tract,GI tract,0.9082326965216856,0.6519508158495161,False,22
+mouse_embryo,E16.5_E1S1_MOSTA,Epidermis,Epidermis,0.965834147517148,0.759986102217923,False,23
+mouse_embryo,E16.5_E1S1_MOSTA,Liver,Liver,0.9661711668990954,0.7435957365917837,False,24
+mouse_embryo,E16.5_E1S1_MOSTA,Bone,Bone,0.9678958135988416,0.4718762740611784,False,25
+adult_human_spinal,GSM6919906_V160-CGND-HRA-02636-D,4,neuronal-like spinal cluster,0.000334308860369,0.0092395958306773,True,1
+adult_human_spinal,GSM6919906_V160-CGND-HRA-02636-D,2,astroglial-enriched cluster,0.0283233577539248,0.131168153616091,True,2
+adult_human_spinal,GSM6919906_V160-CGND-HRA-02636-D,5,other/unassigned cluster,0.1050161413897465,0.2366744084823752,False,3
+adult_human_spinal,GSM6919906_V160-CGND-HRA-02636-D,6,other/unassigned cluster,0.2812607806048591,0.460684717545205,False,4
+adult_human_spinal,GSM6919906_V160-CGND-HRA-02636-D,1,other/unassigned cluster,0.564860287043617,0.4735638185022233,False,5
+adult_human_spinal,GSM6919906_V160-CGND-HRA-02636-D,3,other/unassigned cluster,0.8779280801279293,0.6400908432803458,False,6
+adult_human_spinal,GSM6919906_V160-CGND-HRA-02636-D,0,other/unassigned cluster,0.949214460510847,0.4105372049886442,False,7
+adult_human_spinal,GSM6919909_V225-CGND-HRC-00022-A,5,neuronal-like spinal cluster,0.006556030209019,0.0178085445483009,True,1
+adult_human_spinal,GSM6919909_V225-CGND-HRC-00022-A,2,mitochondrial-high secondary hotspot cluster,0.0128817470869146,0.1630354860617831,True,2
+adult_human_spinal,GSM6919909_V225-CGND-HRC-00022-A,6,other/unassigned cluster,0.1826634426651813,0.2292395512291861,False,3
+adult_human_spinal,GSM6919909_V225-CGND-HRC-00022-A,1,other/unassigned cluster,0.7124685590381458,0.5288495479461535,False,4
+adult_human_spinal,GSM6919909_V225-CGND-HRC-00022-A,3,other/unassigned cluster,0.8020336591850487,0.6671969158218994,False,5
+adult_human_spinal,GSM6919909_V225-CGND-HRC-00022-A,7,other/unassigned cluster,0.887153404499357,0.6552492445639737,False,6
+adult_human_spinal,GSM6919909_V225-CGND-HRC-00022-A,4,other/unassigned cluster,0.9395961670699352,0.650446498858343,False,7
+adult_human_spinal,GSM6919909_V225-CGND-HRC-00022-A,0,other/unassigned cluster,0.9643250392555932,0.6897500871062275,False,8
