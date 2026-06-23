@@ -2,7 +2,7 @@
 
 This repository contains analysis scripts and documentation for the manuscript:
 
-**Spatially informed integrative genomics implicates neuronal and glial regulatory programs in low back pain**
+**Spatially contextualized integrative genomics highlights neuronal and glial regulatory programs in low back pain**
 
 ## Overview
 
